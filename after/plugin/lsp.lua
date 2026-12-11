@@ -1,10 +1,5 @@
 vim.api.nvim_create_autocmd("LspAttach", {
 	callback = function(event)
-		local client = vim.lsp.get_client_by_id(event.data.client_id)
-		if client == nil or client.name == "copilot" then
-			return
-		end
-
 		local opts = { buffer = event.buf }
 		local builtin = require("telescope.builtin")
 		vim.keymap.set("n", "gh", vim.lsp.buf.hover, opts)

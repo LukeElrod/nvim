@@ -60,7 +60,6 @@ vim.keymap.set("n", "<F5>", ":wa<CR>")
 vim.keymap.set("n", "<BS>", ":confirm bdelete<CR>")
 vim.keymap.set("n", "<C-BS>", ":qa<CR>")
 
---fixes weird bug with copilot where it doesn't dismiss suggestions when using ctrl-c instead of esc
 vim.keymap.set("i", "<C-C>", "<Esc>")
 
 --telescope
